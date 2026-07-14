@@ -1,3 +1,3 @@
-Fun little project to learn about web scraping and git.
-This project will grow slowly, as long as time keeps moving.
+Fun little project to learn about web scraping and git.<br>
+This project will grow slowly, as long as time keeps moving.<br>
 Oh yeah the website that i use for scraping is <a href="https://books.toscrape.com" target=_blank>Books to scrape</a>
